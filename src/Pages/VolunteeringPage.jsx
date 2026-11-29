@@ -3,6 +3,8 @@
 
 import { Navbar, Footer, CardContainer, TextHeader, VolunteeringCard } from "../components"
 import { VOLUNTEERING_TYPES } from "../data"
+import { Link } from 'react-router-dom';
+import './VolunteeringPage.css';
 
 const VolunteeringPage = () => {
     return (
@@ -17,6 +19,11 @@ const VolunteeringPage = () => {
                     />
                 ))}
             </CardContainer>
+            <div className="sponsor-button-section">
+                <Link to="https://forms.gle/mCjJ1m79Ae8nMXfq5" className="btn btn--primary">
+                    Apadrina ahora!
+                </Link>
+            </div>
             <Footer />
         </>
     )

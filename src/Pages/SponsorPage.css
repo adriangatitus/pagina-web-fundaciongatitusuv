@@ -1,9 +1,24 @@
 .sponsor-text-bottom {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    margin-bottom: 1.5em;
-    margin-left: 12em;
-    margin-right: 12em;
+    justify-content: center;
     text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.sponsor-text-bottom p {
+    margin-bottom: 12px;
+}
+
+.sponsor-text-bottom ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sponsor-text-bottom li {
+    margin-bottom: 8px;
+    text-align: left;
 }

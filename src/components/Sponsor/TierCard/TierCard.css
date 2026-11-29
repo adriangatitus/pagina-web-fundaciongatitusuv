@@ -329,6 +329,17 @@
     text-align: center;
 }
 
+.tier-card_buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-mini {
+    font-size: 0.9rem;
+    border-radius: 10px;
+    padding: 8px;
+}
+
 /* =========================================================================
    Accesibilidad: respeta preferencia de movimiento reducido
    ========================================================================= */

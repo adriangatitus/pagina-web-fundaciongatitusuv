@@ -61,7 +61,7 @@ export const SERVICE_CATEGORIES = [
                 id: "cowork-sencillo",
                 title: "Michi Trabajador sencillo",
                 subtitle: "1 día",
-                price: "$25.000",
+                price: "$30.000",
                 image: "img/CoworkingTrabajadorSencillo.jpg",
                 includes: [
                     "1 día de coworking",

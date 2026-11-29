@@ -4,8 +4,6 @@ export const CATS = [
   { id: 3, name: "Hyacinth", age: "6 meses", sex: "Hembra", photo: "img/gatitos/Hyacinth.jpg" },
   { id: 4, name: "Anthony", age: "6 meses", sex: "Macho", photo: "img/gatitos/Anthony.jpg" },
   { id: 5, name: "Simon", age: "6 meses", sex: "Macho", photo: "img/gatitos/Simon.jpg" },
-  { id: 6, name: "Sophie", age: "6 meses", sex: "Hembra", photo: "img/gatitos/Sophie.jpg" },
-  { id: 7, name: "Eloise", age: "6 meses", sex: "Hembra", photo: "img/gatitos/Eloise.jpg" },
   { id: 8, name: "Colin", age: "6 meses", sex: "Macho", photo: "img/gatitos/Colin.jpg" },
 ];
 
@@ -50,20 +48,6 @@ export const INFO_CATS = [
       energy: 5,
       physicalContact: 5,
       sociability: 5,
-    },
-  },
-  {
-    id: "sophie",
-    name: "Sophie",
-    age: "6 meses",
-    photo: "img/gatitos/Sophie.jpg",
-    status: "negViral",
-    traits: {
-      temperament: 1,
-      affection: 4,
-      energy: 4,
-      physicalContact: 4,
-      sociability: 4,
     },
   },
   {

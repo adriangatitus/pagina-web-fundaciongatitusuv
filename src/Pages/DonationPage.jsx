@@ -1,5 +1,4 @@
 import { Navbar, Footer, CardContainer, PaymentCard, TextHeader, VolunteeringCard } from "../components"
-
 import { DONATION_TYPES, PAYMENT_METHODS } from "../data"
 /**
  * 

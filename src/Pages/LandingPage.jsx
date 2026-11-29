@@ -21,7 +21,6 @@ const LadingPage = () => {
                 <Link to="/catfeteria" className="btn btn--ghost">
                     Conoce El Gatisario
                 </Link>
-
             </Hero >
             <RescueSection />
             <CafeSection />

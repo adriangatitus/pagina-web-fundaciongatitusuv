@@ -1,6 +1,8 @@
 
 import './ShelterSection.css';
 
+import { Link } from 'react-router-dom';
+
 export default function ShelterSection() {
     return (
         <section className="shelter-section" id="shelter">
@@ -51,17 +53,15 @@ export default function ShelterSection() {
                             ¡Conviértete en hogar de paso y dale a un gatitu un refugio seguro, lleno de amor y cuidados, mientras se recupera y encuentra a su familia definitiva! 🏡🐾
                         </p>
                     </div>
-
-                    <a href="#contacto" className="shelter-button">
-                        Quiero ser hogar de paso
-                        <span>→</span>
-                    </a>
+                    <Link to="https://forms.gle/3sSqjDeUYf5xaF6Y8" className="btn btn--primary shelter-button">
+                        Quiero ser hogar  <span>→</span>
+                    </Link>
                 </div>
 
                 <div className="shelter-visual">
                     <div className="shelter-image-frame">
                         <img
-                            src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=900"
+                            src="/img/HogarDePasoPage.JPG"
                             alt="Gatito esperando encontrar un hogar lleno de amor"
                         />
                         <div className="shelter-image-label">

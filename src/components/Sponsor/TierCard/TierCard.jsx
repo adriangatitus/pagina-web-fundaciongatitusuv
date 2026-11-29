@@ -51,10 +51,15 @@ export default function TierCard({ tier, GENERAL_BENEFITS }) {
               <li key={benefit}>{benefit}</li>
             ))}
           </ul>
+          <section className="tier-card_buttons">
+            <Link to="https://forms.gle/sBmfjbgt4Qz2dBuG9" className="btn-mini btn--primary">
+              Quiero Apadrinar
+            </Link>
+            <Link to="https://wa.link/lscraa" className="btn-mini btn--primary">
+              Más información
+            </Link>
+          </section>
 
-          <Link to="https://wa.link/lscraa" className="btn btn--primary">
-            Quiero Apadrinar
-          </Link>
 
           <span className="tier-card__flip-hint">Toca para ver todos los beneficios ↻</span>
         </div>

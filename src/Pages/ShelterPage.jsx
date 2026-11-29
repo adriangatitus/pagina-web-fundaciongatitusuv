@@ -1,4 +1,5 @@
 import { Navbar, Footer, ShelterSection } from "../components"
+
 const ShelterPage = () => {
     return (
         <>
